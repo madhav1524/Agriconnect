@@ -36,9 +36,9 @@ class Chat_Bot : Fragment() {
 
         val generativeModel = GenerativeModel(
             // For text-only input, use the gemini-pro model
-            modelName = "gemini-2.0-pro",
+            modelName = "gemini-2.5-pro",
             // Access your API key as a Build Configuration variable (see "Set up your API key" above)
-            apiKey = "AIzaSyBas2t-UYqcsdufqijvhh-RoB_NOCIGjEU"
+            apiKey = "AIzaSyDdUdhrO4fUnoYZKSEB0Wi_o3DkiopM5O0"
         )
         chat = generativeModel.startChat(
             history = listOf(

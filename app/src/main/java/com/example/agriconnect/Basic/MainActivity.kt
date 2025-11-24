@@ -25,7 +25,7 @@ import com.google.firebase.firestore.firestore
 import com.google.firebase.storage.FirebaseStorage
 import com.google.firebase.storage.storage
 import java.io.File
-import kotlin.system.exitProcess
+
 
 class MainActivity : AppCompatActivity() {
 
